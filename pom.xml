@@ -21,7 +21,7 @@
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-controls</artifactId>
-            <version>21</version>
+            <version>27.0.1.1</version>
         </dependency>
         <dependency>
             <groupId>com.mysql</groupId>
