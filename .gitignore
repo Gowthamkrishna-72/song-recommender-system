@@ -1,0 +1,30 @@
+# Maven & Build
+/target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
+
+# Logs & Temp
+*.log
+logs/
+*.tmp

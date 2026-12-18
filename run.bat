@@ -1,0 +1,3 @@
+@echo off
+echo Starting Song Recommender System (JavaFX GUI)...
+mvn javafx:run
